@@ -1,0 +1,59 @@
+body{
+    margin:0;
+    font-family: Arial;
+    background-image: url("back.png");
+}
+
+header{
+    background-color:#111111;
+    color:gold;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background-color:#222222;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table, th, td{
+    border:1px solid black;
+}
+
+th{
+    background-color:#003366;
+    color:white;
+    padding:10px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+}
+
+footer{
+    background-color:#111111;
+    color:gold;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
